@@ -1,0 +1,50 @@
+=== GRAMATICA ORIGINAL ===
+Simbolo inicial = S
+VN = {A, B, S}
+VT = {a, b}
+Producoes:
+S -> A B
+A -> a
+B -> b B
+
+
+=== ETAPA 1: ELIMINACAO DE SIMBOLOS INFERTEIS ===
+Iteracao 1:
+Novos ferteis: {A}
+Ferteis acumulados: {A}
+
+Iteracao 2:
+Novos ferteis: {}
+Ferteis acumulados: {A}
+
+Simbolos inferteis removidos: {B, S}
+Producoes removidas nesta etapa:
+- S -> A B
+- B -> b B
+
+Gramatica apos remover inferteis:
+Simbolo inicial = S
+VN = {A}
+VT = {a}
+Producoes:
+A -> a
+
+
+=== ETAPA 2: ELIMINACAO DE SIMBOLOS INALCANCAVEIS ===
+Iteracao 1:
+Novos nao-terminais alcancaveis: {}
+Novos terminais alcancaveis: {}
+VN alcancaveis acumulados: {S}
+VT alcancaveis acumulados: {}
+
+Simbolos inalcancaveis removidos: {A}
+Producoes removidas nesta etapa:
+- A -> a
+
+=== GRAMATICA SIMPLIFICADA ===
+Simbolo inicial = S
+VN = {}
+VT = {}
+Producoes:
+[nenhuma producao]
+

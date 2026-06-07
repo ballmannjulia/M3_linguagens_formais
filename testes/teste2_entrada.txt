@@ -1,0 +1,5 @@
+Símbolo inicial = S
+Produções
+S -> a A
+A -> b
+B -> c
